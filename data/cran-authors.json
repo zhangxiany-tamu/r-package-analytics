@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-29T11:11:23.457Z",
-  "totalPackages": 25899,
-  "processedPackages": 27713,
+  "lastUpdated": "2026-12-01T22:26:36.846Z",
+  "totalPackages": 25892,
+  "processedPackages": 27726,
   "authorData": {
     "AATtools": {
       "author": "Sercan Kahveci [aut, cre]",
@@ -166280,6 +166280,84 @@
       "maintainer": "Pedro Baltazar <pedrobtz@gmail.com>",
       "title": "'Protocol Buffers' Decoding and Encoding with 'upb'",
       "lastUpdated": "2026-11-29T11:11:23.457Z"
+    },
+    "ClonalIndices": {
+      "author": "Sónia Surgy [aut, cre],\nJorge Cadima [aut],\nElsa Gonçalves [aut]",
+      "maintainer": "Sónia Surgy <soniasurgy@isa.ulisboa.pt>",
+      "title": "Clonal Selection Indices Based on Predicted Genotypic Effects",
+      "lastUpdated": "2026-12-01T22:26:36.846Z"
+    },
+    "agroestadistica": {
+      "author": "Jorge Claudio Vargas-Rojas [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-1139-2148>),\nGreivin Hernández-González [aut]",
+      "maintainer": "Jorge Claudio Vargas-Rojas <claudiovargas4@gmail.com>",
+      "title": "Datos del Libro \"Estadística Básica con R\"",
+      "lastUpdated": "2026-12-01T22:26:36.846Z"
+    },
+    "awe": {
+      "author": "Olushina Olawale Awe [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-0442-4519>)",
+      "maintainer": "Olushina Olawale Awe <olawaleawe@gmail.com>",
+      "title": "Analyze, Wrap, Explain: Modeling and Explainable Machine\nLearning",
+      "lastUpdated": "2026-12-01T22:26:36.846Z"
+    },
+    "contabilidados": {
+      "author": "Kléber Formiga Miranda [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-9164-6709>),\nAlexsandro Gonçalves da Silva Prado [aut] (Contribuiu com a função\ncntdd_consultaCNPJ, revisão e ideias sobre o pacote, ORCID:\n<https://orcid.org/0000-0002-7072-3621>),\nYuri Gomes Paiva Azevedo [aut] (Contribuiu com revisão e ideias sobre o\npacote, ORCID: <https://orcid.org/0000-0002-0830-0214>)",
+      "maintainer": "Kléber Formiga Miranda <mirandakf@ufersa.edu.br>",
+      "title": "Accounting and Financial Data Analysis",
+      "lastUpdated": "2026-12-01T22:26:36.846Z"
+    },
+    "dataexcept": {
+      "author": "Diogo Ribeiro [aut, cre, cph] (ORCID:\n<https://orcid.org/0009-0001-2022-7072>)",
+      "maintainer": "Diogo Ribeiro <dfr@esmad.ipp.pt>",
+      "title": "Structured, Classed Failures that Cross Language Boundaries",
+      "lastUpdated": "2026-12-01T22:26:36.846Z"
+    },
+    "ggstackedsurv": {
+      "author": "Alexandre Bohyn [aut, cre, cph]",
+      "maintainer": "Alexandre Bohyn <alexandre.bohyn@kuleuven.be>",
+      "title": "Stacked Probability Plots for Multi-State Survival Models",
+      "lastUpdated": "2026-12-01T22:26:36.846Z"
+    },
+    "jdv": {
+      "author": "Tatsuya Shima [aut, cre],\nDave Gamble [cph] (cJSON library in src/cjson/),\ncJSON contributors [cph] (cJSON library in src/cjson/),\nApache Software Foundation [cph] (nanoarrow C library in\nsrc/nanoarrow/),\nMikkel F. Jørgensen [cph] (flatcc in src/nanoarrow/),\nPaul Hsieh [ctb, cph] (portable stdint.h bundled with flatcc in\nsrc/nanoarrow/)",
+      "maintainer": "Tatsuya Shima <ts1s1andn@gmail.com>",
+      "title": "Lightweight Data Viewer",
+      "lastUpdated": "2026-12-01T22:26:36.846Z"
+    },
+    "memga": {
+      "author": "Sérgio Augusto Faria Salles [aut, cre, cph],\nHenrique Rego Monteiro da Hora [aut]",
+      "maintainer": "Sérgio Augusto Faria Salles <safsalles@hotmail.com>",
+      "title": "Multiple Choice Method for Selecting Sets of Alternatives",
+      "lastUpdated": "2026-12-01T22:26:36.846Z"
+    },
+    "psychdsish": {
+      "author": "Ian Hussey [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0001-8906-7559>)",
+      "maintainer": "Ian Hussey <ian.hussey@unibe.ch>",
+      "title": "Keep Data, R Code, and Outputs Organized and Reproducible",
+      "lastUpdated": "2026-12-01T22:26:36.846Z"
+    },
+    "researchite": {
+      "author": "Tesfahun Mulatu [aut, cre, cph]",
+      "maintainer": "Tesfahun Mulatu <tesfahunmulatu@gmail.com>",
+      "title": "Sample Size Planning with Methods Text and References",
+      "lastUpdated": "2026-12-01T22:26:36.846Z"
+    },
+    "rpisco": {
+      "author": "Paul Efren Santos Andrade [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0002-6635-0375>),\nLeonardo Gutierrez [dtc] (ORCID:\n<https://orcid.org/0000-0002-8658-139X>),\nWaldo Sven Lavado-Casimiro [dtc]",
+      "maintainer": "Paul Efren Santos Andrade <paulefrens@gmail.com>",
+      "title": "Access and Process PISCO High-Resolution Climate Grids for Peru",
+      "lastUpdated": "2026-12-01T22:26:36.846Z"
+    },
+    "rtfqc": {
+      "author": "Xianhua Zeng [aut, cre]",
+      "maintainer": "Xianhua Zeng <huazizeng@gmail.com>",
+      "title": "Read Clinical RTF Outputs and Check Them Against QC Data",
+      "lastUpdated": "2026-12-01T22:26:36.846Z"
+    },
+    "ssadequacy": {
+      "author": "Cansu Ergenç Özdaş [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-4722-0911>)",
+      "maintainer": "Cansu Ergenç Özdaş <cansuergenc7@gmail.com>",
+      "title": "Sample Size Adequacy: Joint Power, Precision, Stability and\nFeasibility Planning",
+      "lastUpdated": "2026-12-01T22:26:36.846Z"
     }
   }
 }
