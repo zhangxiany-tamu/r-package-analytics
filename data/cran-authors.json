@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-01T22:26:36.846Z",
-  "totalPackages": 25892,
-  "processedPackages": 27726,
+  "lastUpdated": "2026-12-06T11:06:28.457Z",
+  "totalPackages": 25935,
+  "processedPackages": 27764,
   "authorData": {
     "AATtools": {
       "author": "Sercan Kahveci [aut, cre]",
@@ -166358,6 +166358,234 @@
       "maintainer": "Cansu Ergenç Özdaş <cansuergenc7@gmail.com>",
       "title": "Sample Size Adequacy: Joint Power, Precision, Stability and\nFeasibility Planning",
       "lastUpdated": "2026-12-01T22:26:36.846Z"
+    },
+    "ARGHelpR": {
+      "author": "Keaka Farleigh [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0002-9195-121X>),\nDylan K. Highland [aut, ctb] (ORCID:\n<https://orcid.org/0009-0000-2757-9161>),\nMegan G. Alderman [aut, ctb] (ORCID:\n<https://orcid.org/0000-0003-2586-9151>),\nEllie M. Faber [aut, ctb] (ORCID:\n<https://orcid.org/0009-0007-3863-5801>),\nLukas Westermann Salas [aut, ctb] (ORCID:\n<https://orcid.org/0009-0008-2716-6699>),\nDrew R. Schield [aut, cph, ctb] (ORCID:\n<https://orcid.org/0000-0001-7854-9480>)",
+      "maintainer": "Keaka Farleigh <keakafarleigh@gmail.com>",
+      "title": "Summarize and Visualize Ancestral Recombination Graphs",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "AgriDesign": {
+      "author": "Luis Ángel Barrera-Guzmán [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0001-8057-2583>)",
+      "maintainer": "Luis Ángel Barrera-Guzmán <lbarrerag@chapingo.mx>",
+      "title": "Design and Analysis of Agricultural Experiments",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "DiagProgMeta": {
+      "author": "Ryota Kinugawa [aut, ctb],\nKota Nakaike [aut, ctb],\nYamato Hashimoto [aut, ctb],\nYi Zhou [aut, cre] (ORCID: <https://orcid.org/0000-0001-9254-3245>)",
+      "maintainer": "Yi Zhou <zhouy@people.kobe-u.ac.jp>",
+      "title": "Diagnostic and Prognostic Meta-Analysis with Sensitivity\nAnalysis",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "GammaGammaCov": {
+      "author": "Ka Lok Lee [aut, cre]",
+      "maintainer": "Ka Lok Lee <kaloklee@gmail.com>",
+      "title": "Gamma-Gamma Spend Models with Covariates",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "LexOPS": {
+      "author": "Jack Taylor [aut, cre] (ORCID: <https://orcid.org/0000-0003-4765-0118>),\nAlistair Beith [aut] (ORCID: <https://orcid.org/0000-0002-2260-4441>)",
+      "maintainer": "Jack Taylor <Taylor@psych.uni-frankfurt.de>",
+      "title": "Selecting Matched Items for Factorial Designs",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "MEXGB": {
+      "author": "Oyebayo Ridwan Olaniran [aut, cre] (ORCID:\n<https://orcid.org/0000-0001-7342-8639>),\nSaheed Kunle Ajibade [aut],\nSamuel Adewale Aderoju [aut]",
+      "maintainer": "Oyebayo Ridwan Olaniran <rid4stat@yahoo.com>",
+      "title": "Mixed-Effect Extreme Gradient Boosting for Longitudinal Data",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "clusta": {
+      "author": "Karuna G. Reddy [aut, cre],\nGabiriele Bulivou [aut],\nM. G. M. Khan [aut]",
+      "maintainer": "Karuna G. Reddy <karuna.reddy@auckland.ac.nz>",
+      "title": "Spectral, Distribution-Aware and Dynamic-Programming Clustering",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "eventsurvey": {
+      "author": "Yusaku Horiuchi [aut, cre] (ORCID:\n<https://orcid.org/0000-0003-0295-4089>),\nGuoer Liu [aut] (ORCID: <https://orcid.org/0000-0002-7309-9801>),\nJieun Oh [aut] (ORCID: <https://orcid.org/0000-0003-2810-0145>),\nYuki Shiraito [aut] (ORCID: <https://orcid.org/0000-0003-0264-1138>)",
+      "maintainer": "Yusaku Horiuchi <yusaku.horiuchi@gmail.com>",
+      "title": "Causal Inference for Events During Surveys",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "gg.sn": {
+      "author": "Adelchi Azzalini [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-7583-1269>)",
+      "maintainer": "Adelchi Azzalini <adelchi.azzalini@unipd.it>",
+      "title": "Graphical Methods for the 'sn' Package Based on the 'ggplot2'\nPackage",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "hsemx": {
+      "author": "Rezzy Eko Caraka [aut, cre]",
+      "maintainer": "Rezzy Eko Caraka <rezzyekocaraka@gmail.com>",
+      "title": "Extended Hierarchical Structural Equation Models via\nh-Likelihood",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "maplore": {
+      "author": "Juan Manuel Tocho [aut, cre, cph]",
+      "maintainer": "Juan Manuel Tocho <juanmtocho.dev@gmail.com>",
+      "title": "Context Components that Help Readers Understand 'mapgl' Maps",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "mssm": {
+      "author": "Benjamin Christoffersen [cre, aut] (ORCID:\n<https://orcid.org/0000-0002-7182-1346>),\nAnthony Williams [cph]",
+      "maintainer": "Benjamin Christoffersen <boennecd@gmail.com>",
+      "title": "Multivariate State Space Models",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "obrotomierz": {
+      "author": "Rafał Błażewski [aut, cre] (ORCID:\n<https://orcid.org/0009-0003-7680-1154>)",
+      "maintainer": "Rafał Błażewski <rafal@blazewski.com>",
+      "title": "Open Data on Polish Savings Bonds and Retail Government Bonds",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "pfandbriefcalc": {
+      "author": "Dimitrios Geromichalos [aut, cre] (Dr.),\nRiskDataScience GmbH [cph, fnd]",
+      "maintainer": "Dimitrios Geromichalos <riskdatascience@web.de>",
+      "title": "Calculations and Controls for German Covered Bonds",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "proxmint": {
+      "author": "Priandhika [aut, cre],\nProxmint [cph]",
+      "maintainer": "Priandhika <support@proxmint.com>",
+      "title": "Client for the 'Proxmint' Free Proxy List",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "rddinterf": {
+      "author": "Elena Dal Torrione [aut, cre],\nTiziano Arduini [aut],\nLaura Forastiere [aut] (ORCID: <https://orcid.org/0000-0003-3721-9826>)",
+      "maintainer": "Elena Dal Torrione <elena.daltorrione@yale.edu>",
+      "title": "Estimation of Causal Effects in Regression Discontinuity Designs\nUnder Interference",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "regcore": {
+      "author": "Ricardo Rasmussen Petterle [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0001-7735-1077>)",
+      "maintainer": "Ricardo Rasmussen Petterle <ricardopetterle@ufpr.br>",
+      "title": "S3 Generic Functions for Regression Models",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "riskpred": {
+      "author": "James Dowty [aut, cre],\nRobert MacInnis [aut]",
+      "maintainer": "James Dowty <jgdowty@gmail.com>",
+      "title": "Cancer Risk Prediction from Complex Family History and Other\nData",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "seg": {
+      "author": "Seong-Yun Hong [aut, cre],\nDavid O'Sullivan [aut],\nBenjamin Jarvis [ctb] (scaled kernels in localenv()),\nChanglock Choi [ctb]",
+      "maintainer": "Seong-Yun Hong <syhong@khu.ac.kr>",
+      "title": "Measuring Spatial Segregation",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "skmle": {
+      "author": "Dayu Sun [aut, cre, cph]",
+      "maintainer": "Dayu Sun <dayusun@iu.edu>",
+      "title": "Sieve Maximum Kernel-Weighted Log-Likelihood Estimation",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "slimeta": {
+      "author": "Nusrat Rabbee [aut, cre]",
+      "maintainer": "Nusrat Rabbee <rabbee@berkeley.edu>",
+      "title": "Stacked Linear Mixed-Effects Framework for Multivariate\nMeta-Analysis",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "sltree": {
+      "author": "Can Zhou [aut, cre],\nShuai Wang [aut],\nXiaofei Wang [aut],\nJianhua Guo [aut],\nKey Program of the National Natural Science Foundation of China [fnd]\n(Grant No. 12431009),\nNational Natural Science Foundation of China [fnd] (Grant No. 12171076,\n12226003, 12601508),\nNational Key Research and Development Program of China [fnd] (Grant No.\n2020YFA0714100),\nBasic Research Program of Jiangsu [fnd] (Grant No. BK20230439),\nAlan Genz [ctb, cph] (TVPACK BVND),\nR Core Team [cph] (Brent_fmin),\nMingze Huang [ctb, cph] (latentcor),\nGrace Yoon [ctb, cph] (latentcor),\nChristian Müller [ctb, cph] (latentcor),\nIrina Gaynanova [ctb, cph] (latentcor)",
+      "maintainer": "Can Zhou <zhouc@nau.edu.cn>",
+      "title": "Structure Learning for Semiparametric/Latent Tree Models",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "smsgora": {
+      "author": "Joseph Niyogushimwa [aut, cre],\nTekservix [cph, fnd]",
+      "maintainer": "Joseph Niyogushimwa <niyogushimwaj967@gmail.com>",
+      "title": "Client for the 'SMS Gora' SMS Gateway",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "softcats": {
+      "author": "Marcell T. Kurbucz [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0002-0121-6781>),\nEconomic and Social Research Council [fnd] (Grant UKRI5718)",
+      "maintainer": "Marcell T. Kurbucz <m.kurbucz@ucl.ac.uk>",
+      "title": "Regression on Predicted Categories with Calibrated Probabilities",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "spice": {
+      "author": "André Leite [aut, cre],\nThe Regents of the University of California [cph] ('SPICE3f5', from\nwhich the simulation engine is derived),\nThe authors of the dependency Rust crates [cph] (see inst/AUTHORS for\ndetails)",
+      "maintainer": "André Leite <leite@castlab.org>",
+      "title": "Circuit Simulation with a 'SPICE3f5'-Derived Engine",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "spmboost": {
+      "author": "Lars Knieper [aut, cre]",
+      "maintainer": "Lars Knieper <lars.knieper@uni-goettingen.de>",
+      "title": "Model-Based Boosting with Gaussian Process Spatial Effects",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "stamp": {
+      "author": "R.Andres Castaneda [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0003-1154-1374>),\nDiana C. Garcia Rojas [aut, cph] (ORCID:\n<https://orcid.org/0000-0001-9423-3865>)",
+      "maintainer": "R.Andres Castaneda <acastanedaa@worldbank.org>",
+      "title": "Reproducible Artifact Store with Sidecars and Version History",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "stringSAS": {
+      "author": "Geonhyeok Jeong [aut, cre]",
+      "maintainer": "Geonhyeok Jeong <statsergeant@gmail.com>",
+      "title": "SAS-Inspired Character Manipulation Functions",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "tobit.mean": {
+      "author": "Bill Denney [aut, cre] (ORCID: <https://orcid.org/0000-0002-5759-428X>)",
+      "maintainer": "Bill Denney <wdenney@humanpredictions.com>",
+      "title": "Calculate Descriptive Statistics of Censored Vectors",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "tsvisibility": {
+      "author": "Francisco J. Muñoz [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-0874-6275>),\nJuan Carlos Nuño [aut]",
+      "maintainer": "Francisco J. Muñoz <f.j.munoz.ortega@gmail.com>",
+      "title": "Visibility Graphs and Partial Visibility Curves of Time Series",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "unisono": {
+      "author": "Julius Baumhakel [aut, cre, cph] (ORCID = 0009-0006-8999-7303),\nSiegfried Hörmann [ctb] (ORCID = 0000-0001-5878-2840),\nMatthias Neumann [ctb] (ORCID = 0000-0002-5782-6773)",
+      "maintainer": "Julius Baumhakel <baumhakel@tugraz.at>",
+      "title": "Uniformity-Based Isotropy Testing for Non-Scalar Objects",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "variplex": {
+      "author": "Rubén Heradio [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0002-7131-0482>, first author of Strong4VM\nand BoneDigger),\nLuis Cambelo [ctb, cph] (Strong4VM and BoneDigger),\nMiguel A. Olivero [ctb, cph] (Strong4VM),\nJosé Manuel Sánchez Ruíz [ctb, cph] (Strong4VM),\nAlberto Pérez García-Plaza [ctb, cph] (Strong4VM),\nDavid Fernández Amorós [ctb, cph] (Strong4VM),\nGilles Audemard [ctb, cph] (Glucose SAT solver),\nLaurent Simon [ctb, cph] (Glucose SAT solver),\nNiklas Eén [ctb, cph] (MiniSat, on which Glucose is based),\nNiklas Sörensson [ctb, cph] (MiniSat, on which Glucose is based),\nDictino Chaos [ctb, cph] (BoneDigger backbone solver),\nTerence Parr [ctb, cph] (ANTLR 4 C++ runtime),\nSam Harwell [ctb, cph] (ANTLR 4 C++ runtime),\nThe ANTLR Project [cph] (ANTLR 4 C++ runtime),\nThe UVL parser contributors [cph] (UVL grammar from which the parser in\nsrc/s4/uvl2dimacs/parser was generated)",
+      "maintainer": "Rubén Heradio <rheradio@issi.uned.es>",
+      "title": "Analysis of Strong Dependency and Conflict Graphs of Variability\nModels",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "volumr": {
+      "author": "Pablo Almaraz [aut, cre] (ORCID:\n<https://orcid.org/0000-0003-1416-2695>),\nManuel Fernandez-Barba [aut] (ORCID:\n<https://orcid.org/0000-0001-8953-2481>),\nDataLab ICMAN [aut] (URL: https://datalab-icman.github.io/)",
+      "maintainer": "Pablo Almaraz <pablo.almaraz@csic.es>",
+      "title": "Interactive Volume Rendering of Gridded Three-Dimensional Fields",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "waservix": {
+      "author": "Joseph Niyogushimwa [aut, cre],\nTekservix [cph, fnd]",
+      "maintainer": "Joseph Niyogushimwa <niyogushimwaj967@gmail.com>",
+      "title": "Client for the 'WAservix' 'WhatsApp' API Gateway",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "whatsnew": {
+      "author": "Hugo Bottois [cre, aut] (ORCID:\n<https://orcid.org/0000-0003-4674-0875>),\nEdward Gillian [aut] (ORCID: <https://orcid.org/0000-0003-2732-5107>),\nPaulin Charliquart [aut],\nAndre Couturier [aut],\nSanofi [cph, fnd]",
+      "maintainer": "Hugo Bottois <hugo.bottois@sanofi.com>",
+      "title": "Package Version Comparison",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "windcut": {
+      "author": "Kaique S. Alves [aut, cre] (ORCID:\n<https://orcid.org/0000-0001-9187-0252>)",
+      "maintainer": "Kaique S. Alves <kaiquedsalves@gmail.com>",
+      "title": "Weather Time Series Feature Engineering for Plant Disease\nEpidemiology",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "zuhttp": {
+      "author": "Pedro Baltazar [aut, cre, cph],\nKazuho Oku [cph] (picohttpparser, see inst/COPYRIGHTS),\nTokuhiro Matsuno [cph] (picohttpparser, see inst/COPYRIGHTS),\nDaisuke Murase [cph] (picohttpparser, see inst/COPYRIGHTS),\nShigeo Mitsunari [cph] (picohttpparser, see inst/COPYRIGHTS),\nWeijia Song [cph] (uriparser, see inst/COPYRIGHTS),\nSebastian Pipping [cph] (uriparser, see inst/COPYRIGHTS),\nTatsuhiro Tsujikawa [cph] (nghttp2, see inst/COPYRIGHTS),\nnghttp2 contributors [cph] (nghttp2, see inst/COPYRIGHTS),\nsfparse contributors [cph] (sfparse within nghttp2, see\ninst/COPYRIGHTS),\nnghttp3 contributors [cph] (sfparse within nghttp2, see\ninst/COPYRIGHTS)",
+      "maintainer": "Pedro Baltazar <pedrobtz@gmail.com>",
+      "title": "Minimal HTTP Client Using Native System TLS",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
+    },
+    "zusbml": {
+      "author": "Pedro Baltazar [aut, cre, cph]",
+      "maintainer": "Pedro Baltazar <pedrobtz@gmail.com>",
+      "title": "Read, Write and Derive Equations from SBML Models",
+      "lastUpdated": "2026-12-06T11:06:28.457Z"
     }
   }
 }
