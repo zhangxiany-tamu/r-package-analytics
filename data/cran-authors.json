@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-20T08:50:58.309Z",
-  "totalPackages": 26130,
-  "processedPackages": 27961,
+  "lastUpdated": "2026-12-27T09:38:29.244Z",
+  "totalPackages": 26204,
+  "processedPackages": 28045,
   "authorData": {
     "AATtools": {
       "author": "Sercan Kahveci [aut, cre]",
@@ -167768,6 +167768,510 @@
       "maintainer": "Fernando Reis <fernando@lopesreis.eu>",
       "title": "Client for the 'TypeSafe' AI API",
       "lastUpdated": "2026-12-20T08:50:58.309Z"
+    },
+    "Cohort2Trajectory": {
+      "author": "Markus Haug [aut, cre] (ORCID: <https://orcid.org/0000-0003-0935-3307>),\nGreete Kelli Aava [ctb],\nRaivo Kolde [aut] (ORCID: <https://orcid.org/0000-0003-2886-6298>)",
+      "maintainer": "Markus Haug <markus.haug@ut.ee>",
+      "title": "Create Patient Trajectories from Clinical Cohorts",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "CompStellation": {
+      "author": "Kaden Muffett [aut, cre]",
+      "maintainer": "Kaden Muffett <kmmuffett@gmail.com>",
+      "title": "Interpretable Star Plots for Compositional Ecological Data",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "CompositionalCRSE": {
+      "author": "Michail Tsagris [aut, cre]",
+      "maintainer": "Michail Tsagris <mtsagris@uoc.gr>",
+      "title": "Cluster Robust Standard Errors for Compositional Data Regression\nModels",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "CompositionalPDA": {
+      "author": "Michail Tsagris [aut, cre]",
+      "maintainer": "Michail Tsagris <mtsagris@uoc.gr>",
+      "title": "Discriminant Analysis for Compositional Data Using Power\nTransformations",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "EDAC": {
+      "author": "Rogelio Salinas Gutiérrez [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0002-1669-4460>),\nByron Axel Morales Gutiérrez [aut, cph] (ORCID:\n<https://orcid.org/0009-0006-3446-3830>),\nJhon Daniel Aguilar Payares [aut, cph] (ORCID:\n<https://orcid.org/0009-0009-6509-4486>),\nJuan Alberto Dávila del Alto [aut, cph] (ORCID:\n<https://orcid.org/0009-0007-2798-6251>),\nJonathan Michell Jauregui Carranza [aut, cph] (ORCID:\n<https://orcid.org/0009-0005-2688-8065>),\nHiram Efraim Macias Ruelas [aut, cph] (ORCID:\n<https://orcid.org/0009-0009-3847-159X>),\nMaría Fernanda Nieto Guerrero [aut, cph] (ORCID:\n<https://orcid.org/0009-0000-1738-1733>),\nManuel Alonso Segoviano Baltazar [aut, cph] (ORCID:\n<https://orcid.org/0009-0007-1494-7472>),\nPedro Abraham Montoya Calzada [aut, cph] (ORCID:\n<https://orcid.org/0009-0002-3497-210X>)",
+      "maintainer": "Rogelio Salinas Gutiérrez <rogelio.salinas@edu.uaa.mx>",
+      "title": "Estimation of Distribution Algorithms with Copulas",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "EstimStableSDE": {
+      "author": "Solym Manou-Abi [aut, cre],\nGilles Christ Dansou [aut],\nYousri Slaoui [aut]",
+      "maintainer": "Solym Manou-Abi <solym.manou.abi@univ-poitiers.fr>",
+      "title": "Estimation for Stable-Driven Stochastic Differential Equations",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "GiniWegNeg": {
+      "author": "Emanuela Raffinetti [aut, cre],\nFabio Aimar [aut]",
+      "maintainer": "Emanuela Raffinetti <emanuela.raffinetti@unipv.it>",
+      "title": "Computing the Gini-Based Coefficients for Weighted and Negative\nAttributes",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "HMRisk": {
+      "author": "Machanuru Raviteja [aut, ctb] (ORCID:\n<https://orcid.org/0009-0002-9960-9600>),\nVinayaka [aut, cre] (ORCID: <https://orcid.org/0000-0001-5004-0084>),\nMuthyala Mahendra [aut, ctb],\nCharishma Nandimandalam [aut, ctb],\nCh. Srinivasa Rao [aut, ctb] (ORCID:\n<https://orcid.org/0000-0003-0635-3141>),\nManoj Shrivastava [aut, ctb],\nP. Murali [aut, ctb] (ORCID: <https://orcid.org/0000-0002-1149-7097>),\nAdupa Shanmuka [aut, ctb],\nLohit Kumar Baishya [aut, ctb]",
+      "maintainer": "Vinayaka <vinayaka.b3vs@gmail.com>",
+      "title": "Heavy Metal Contamination and Risk Indices for Environment and\nFood",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "HWInfoLSTM": {
+      "author": "Md Yeasin [aut],\nRanjit Kumar Paul [aut, cre],\nPushkar Bora [aut]",
+      "maintainer": "Ranjit Kumar Paul <ranjitstat@gmail.com>",
+      "title": "Holt-Winters Informed LSTM for Time Series Forecasting",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "KNN.normalization": {
+      "author": "Javier Marchena-Hurtado [aut, cre, cph]",
+      "maintainer": "Javier Marchena-Hurtado <javier.marchena.hurtado@gmail.com>",
+      "title": "Neighbor-Based Normalization of CITE-Seq Protein Data",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "NashKG": {
+      "author": "Hengliang Wang [aut, cre]",
+      "maintainer": "Hengliang Wang <wanghl66@njust.edu.cn>",
+      "title": "Knowledge Gradient for Finite Nash Equilibrium Search",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "ParallelDSM": {
+      "author": "Jintao Zhang [aut, cre],\nXiaodong Song [aut],\nPeicong Tang [aut],\nWentao Zhu [aut],\nGaoqiang Ge [aut],\nJun Zhu [aut],\nGanlin Zhang [aut]",
+      "maintainer": "Jintao Zhang <chang4n@outlook.com>",
+      "title": "Resource-Aware Parallel Digital Soil Mapping",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "PowerRanger": {
+      "author": "Aurore Georget [aut, cre],\nMarion Kret [aut],\nThomas Ferté [aut],\nTyphania Akoto [aut],\nUSMR CHU de Bordeaux [aut]",
+      "maintainer": "Aurore Georget <biostatisticiens.usmr@chu-bordeaux.fr>",
+      "title": "Randomization and Sample Size Calculation for Clinical Trials",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "QuipuDocs": {
+      "author": "Victor-Hugo Baldera-Chapoñan [aut, cre] (ORCID:\n<https://orcid.org/0009-0003-4321-7103>, LinkedIn:\nhttps://www.linkedin.com/in/victor-hugo-baldera-chapo%C3%B1an-35a350390/),\nYoel Diaz-Saucedo [aut] (ORCID:\n<https://orcid.org/0009-0003-9765-136X>, LinkedIn:\nhttps://www.linkedin.com/in/yoel-diaz-saucedo/),\nFlavio Lozano-Isla [aut] (ORCID:\n<https://orcid.org/0000-0002-0714-669X>, LinkedIn:\nhttps://www.linkedin.com/in/flozanoisla/)",
+      "maintainer": "Victor-Hugo Baldera-Chapoñan <victorhugobalderachaponan@gmail.com>",
+      "title": "Batch Letters, Official Documents and Certificates from\nTemplates",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "RcppOptimLib": {
+      "author": "Satyaprakash Nayak [aut, cre] (ORCID:\n<https://orcid.org/0000-0001-7225-1317>),\nKeith O'Hara [aut, cph] (Author of the OptimLib C++ library)",
+      "maintainer": "Satyaprakash Nayak <satyaprakash.nayak@gmail.com>",
+      "title": "An Interface to the C++ Numerical Optimization Library\n'OptimLib'",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "TVSurvBART": {
+      "author": "Keming Zhang [aut, cre],\nYudan Zou [aut],\nFan Li [aut],\nLiangyuan Hu [aut],\nRobert McCulloch [ctb, cph] (BART package code),\nRodney Sparapani [ctb, cph] (BART package code),\nCharles Spanbauer [ctb, cph] (BART package code)",
+      "maintainer": "Keming Zhang <keming_zhang@brown.edu>",
+      "title": "Survival BART with Time-Varying Covariates and Random Effects",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "TrajectoryMarkovAnalysis": {
+      "author": "Markus Haug [aut, cre] (ORCID: <https://orcid.org/0000-0003-0935-3307>),\nRaivo Kolde [aut] (ORCID: <https://orcid.org/0000-0003-2886-6298>)",
+      "maintainer": "Markus Haug <markus.haug@ut.ee>",
+      "title": "Estimate and Simulate Discrete Patient Trajectories",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "WRite": {
+      "author": "Samuel JOBERT [aut, cre]",
+      "maintainer": "Samuel JOBERT <samuel.jobert@gmail.com>",
+      "title": "Manipulate Word Documents",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "acmgvalidator": {
+      "author": "Dylan Lawless [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0001-8496-3725>)",
+      "maintainer": "Dylan Lawless <admin@switzerlandomics.ch>",
+      "title": "Structured ACMG/AMP Variant Evidence Validation",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "betascoreBP": {
+      "author": "Nirian Martin [aut, cre] (ORCID:\n<https://orcid.org/0000-0003-4766-1909>)",
+      "maintainer": "Nirian Martin <nimartin@ucm.es>",
+      "title": "Robust Breusch-Pagan and Koenker Tests for Heteroscedasticity",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "bnmops": {
+      "author": "Juan C. Luengo [aut, cre],\nDario Ramos-Lopez [aut],\nRafael Rumi [aut]",
+      "maintainer": "Juan C. Luengo <jll249@inlumine.ual.es>",
+      "title": "Hybrid Bayesian Network Using Mixtures of Polynomials with Tails\n(tMoPs)",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "bodcheck": {
+      "author": "Marco De la Cruz [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-1313-541X>)",
+      "maintainer": "Marco De la Cruz <marco.delacruzs@kuleuven.be>",
+      "title": "Checks Before Building Benefit-of-the-Doubt Composite Indicators",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "bonsaiforest2": {
+      "author": "Miriam Pedrera Gomez [aut, cre],\nIsaac Gravestock [aut],\nMarcel Wolbers [aut]",
+      "maintainer": "Miriam Pedrera Gomez <miriam.pedrera@indivi.io>",
+      "title": "Flexible Bayesian Shrinkage Models for Subgroup Analysis",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "bootlace": {
+      "author": "Justin Wilkins [aut, cre, cph]",
+      "maintainer": "Justin Wilkins <justin.wilkins@occams.com>",
+      "title": "Bootstrap Inference and Plots for Logistic, Emax and Cox Models",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "bootqcc": {
+      "author": "Mohamad Yamen Al-Mohamad [aut, cre] (ORCID:\n<https://orcid.org/0009-0009-1665-7203>),\nAli Akbar Hydari [aut],\nHossein Jabbari Khamnei [aut]",
+      "maintainer": "Mohamad Yamen Al-Mohamad <yamenmohamad@tabrizu.ac.ir>",
+      "title": "Parametric Bootstrap Control Charts for Any Distribution",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "bssd": {
+      "author": "Kristian Brock [aut] (ORCID: <https://orcid.org/0000-0002-3921-0166>),\nChen Chen [aut],\nGreg Fuller [aut],\nMarianna Grinberg [aut],\nJesus Minguez [aut],\nIolo Williams [aut],\nNils Penard [aut, cre],\nUCB S.A., Belgium [cph, fnd]",
+      "maintainer": "Nils Penard <nils.penard@ucb.com>",
+      "title": "Bayesian Safety Signal Detection",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "caMST": {
+      "author": "Anthony Raborn [aut, cre, cph],\nDavid Magis [ctb, cph] (Author of the mstR code vendored in\nR/mstR_vendored.R),\nDuanli Yan [ctb, cph] (Author of the mstR code vendored in\nR/mstR_vendored.R),\nAlina von Davier [ctb, cph] (Author of the mstR code vendored in\nR/mstR_vendored.R)",
+      "maintainer": "Anthony Raborn <anthony.w.raborn@gmail.com>",
+      "title": "Mixed Computerized Adaptive Multistage Testing",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "calibcheck": {
+      "author": "Hurcheson Asante Ofori [aut, cre, cph]",
+      "maintainer": "Hurcheson Asante Ofori <oforihurcheson@gmail.com>",
+      "title": "Audit Normalized Calibration Weights",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "capre": {
+      "author": "Andrew Wilson [aut, cre]",
+      "maintainer": "Andrew Wilson <wilson.stats@gmail.com>",
+      "title": "Causal Price-Elastic Recourse with Graph Gating",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "carbr": {
+      "author": "André Leite [aut, cre] (ORCID: <https://orcid.org/0000-0002-4718-9766>),\nMarcos Wasiliew [aut] (ORCID: <https://orcid.org/0009-0004-4694-3159>),\nHugo Vasconcelos [aut] (ORCID: <https://orcid.org/0000-0001-6249-0920>),\nCarlos Amorim [aut] (ORCID: <https://orcid.org/0000-0001-6315-8305>),\nDiogo Bezerra [aut] (ORCID: <https://orcid.org/0000-0002-1216-8674>),\nJúlia Nascimento Barreto [aut] (ORCID:\n<https://orcid.org/0009-0004-2851-7770>),\nHortênsia Nunes Braz de Oliveira [aut] (ORCID:\n<https://orcid.org/0009-0002-3638-7211>)",
+      "maintainer": "André Leite <leite@castlab.org>",
+      "title": "Access the Rural Environmental Registry of Brazil ('CAR')",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "centralplaces": {
+      "author": "Yusuf Eminoğlu [aut, cre, cph] (ORCID:\n<https://orcid.org/0009-0005-6000-2934>)",
+      "maintainer": "Yusuf Eminoğlu <geospacephilo@gmail.com>",
+      "title": "Settlement Hierarchies from Service Inventories and Flows",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "chainlink": {
+      "author": "Alain Quartier-la-Tente [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0001-7890-3857>)",
+      "maintainer": "Alain Quartier-la-Tente <alain.quartier@yahoo.fr>",
+      "title": "Chain-Linked Price and Volume Measures",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "cibec": {
+      "author": "Ruchi Trivedi [aut, cre]",
+      "maintainer": "Ruchi Trivedi <ruchitrivedi881@gmail.com>",
+      "title": "Evidence-Based Review of Unusual Sales Records",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "compphysiol": {
+      "author": "Niklas Hartung [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-4000-6525>),\nWilhelm Huisinga [aut] (ORCID: <https://orcid.org/0000-0002-5249-3914>),\nUniversity of Potsdam, Germany [fnd]",
+      "maintainer": "Niklas Hartung <niklas.hartung@uni-potsdam.de>",
+      "title": "Computational Physiology Toolbox",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "dataeuropa": {
+      "author": "Nigel Randsley [aut, cre]",
+      "maintainer": "Nigel Randsley <nigel.randsley@protonmail.com>",
+      "title": "Access the 'data.europa.eu' European Open Data Portal",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "diagnosticSummary": {
+      "author": "Pat Johnson [aut, cre] (ORCID: <https://orcid.org/0000-0001-8365-1375>),\nRickey Carter [aut]",
+      "maintainer": "Pat Johnson <Johnson.Pat@mayo.edu>",
+      "title": "Diagnostic Accuracy Summaries for Binary Classifiers",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "dpdscale": {
+      "author": "Nirian Martín [aut, cre] (ORCID:\n<https://orcid.org/0000-0003-4766-1909>)",
+      "maintainer": "Nirian Martín <nimartin@ucm.es>",
+      "title": "Minimum DPD Estimation for Log-Location-Scale Regression Models",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "ecatools": {
+      "author": "Francisco J. Muñoz [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-0874-6275>)",
+      "maintainer": "Francisco J. Muñoz <fcomunoz@alumnos.upm.es>",
+      "title": "Simulation and Analysis of Elementary Cellular Automata",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "fhirviews": {
+      "author": "Ronald Fabricio Salas Guerrero [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0001-5077-1522>),\nNational Library of Medicine [cph] (fhirpath.js and ucum-lhc libraries\nin inst/js),\nHealth Samurai [cph] (fhirpath.js library in inst/js),\nThe ANTLR Project [cph] (antlr4 runtime bundled in fhirpath.js),\nSasha Koss [cph] (date-fns library bundled in fhirpath.js),\nMichael Mclaughlin [cph] (decimal.js library bundled in fhirpath.js),\nJos de Jong [cph] (lossless-json library in inst/js),\nHealth Level Seven International [cph] (FHIR R4 mapping metadata in\ninst/schema),\nRegenstrief Institute, Inc. [cph] (UCUM table bundled in fhirpath.js),\nSQL on FHIR project contributors [cph] (conformance test suite in\ninst/sof-tests)",
+      "maintainer": "Ronald Fabricio Salas Guerrero <fabriciosalasguerrero@gmail.com>",
+      "title": "HL7 FHIR Client and SQL on FHIR View Engine",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "fixedincome": {
+      "author": "Wilson Freitas [aut, cre, cph]",
+      "maintainer": "Wilson Freitas <wilson.freitas@gmail.com>",
+      "title": "Fixed Income Models, Calculations, Data Structures and\nInstruments",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "foosball3": {
+      "author": "Pepijn de Vries [aut, cre, dtc] (ORCID:\n<https://orcid.org/0000-0002-7961-6646>)",
+      "maintainer": "Pepijn de Vries <pepijn.devries@outlook.com>",
+      "title": "An App to Manage and Organise Foosball Tournaments",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "fusednet": {
+      "author": "Md Mehedi Hasan Bhuiyan [aut, cre]",
+      "maintainer": "Md Mehedi Hasan Bhuiyan <309mdhasan@gmail.com>",
+      "title": "Fast Sparse Fused Lasso Paths for Generalised Linear and Cox\nModels",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "ggforma": {
+      "author": "Shanlong Ding [aut, cre] (ORCID:\n<https://orcid.org/0000-0001-9048-6670>)",
+      "maintainer": "Shanlong Ding <dings@who.int>",
+      "title": "Professional Graphics and Typography for 'ggplot2'",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "ggplot3d": {
+      "author": "Gilles Colling [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0003-3070-6066>),\nThe Manifold Authors [ctb, cph] (Bundled Manifold library),\nAngus Johnson [ctb, cph] (Bundled Clipper2 library),\nJared Hoberock [ctb, cph] (Manifold utilities),\nNathan Bell [ctb, cph] (Manifold utilities),\nWenzel Jakob [ctb, cph] (Disjoint-set implementation),\nwi-re [ctb, cph] (Singular value decomposition),\nSun Microsystems, Inc. [cph] (Mathematical functions),\nAntti Kuukka [ctb] (Public-domain quickhull adapted in Manifold),\nSterling Orsten [ctb] (Public-domain linalg adapted in Manifold)",
+      "maintainer": "Gilles Colling <gilles.colling051@gmail.com>",
+      "title": "3D Plots in the Grammar of Graphics",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "glmseg": {
+      "author": "Modibo Diabaté [aut, cre],\nGrégory Nuel [aut],\nOlivier Bouaziz [aut]",
+      "maintainer": "Modibo Diabaté <modibo.diabate.pro@gmail.com>",
+      "title": "Change-Point Detection in Regression Models via the Max-EM\nAlgorithm",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "internetdata": {
+      "author": "Uman Shahzad [aut, cre],\nMslm Dev [cph]",
+      "maintainer": "Uman Shahzad <uman@internetdata.io>",
+      "title": "Client for the 'InternetData' API",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "jouriepi": {
+      "author": "Ghaith Baccari [aut, cre]",
+      "maintainer": "Ghaith Baccari <baccarighaith18@gmail.com>",
+      "title": "Clinical Epidemiology and Biostatistics Analysis Engine",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "judgeaudit": {
+      "author": "Prabhu Rangaraju [aut, cre] (ORCID:\n<https://orcid.org/0009-0009-1861-1401>)",
+      "maintainer": "Prabhu Rangaraju <prabhu.evals@gmail.com>",
+      "title": "Design and Analysis of Human Gold-Standard Audits of AI Judges",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "lcamate": {
+      "author": "Juan C. Gaviria-Chaverra [aut, cre] (ORCID:\n<https://orcid.org/0009-0008-9403-416X>)",
+      "maintainer": "Juan C. Gaviria-Chaverra <jcarlos.gaviria@udea.edu.co>",
+      "title": "Matrix-Based Life Cycle Assessment",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "lex1dx": {
+      "author": "N. Sriram [aut, cre, cph],\nAllan Grønlund [ctb, cph] (Author of bundled kmeans1d wilber-interp\nsolver)",
+      "maintainer": "N. Sriram <comunaware@gmail.com>",
+      "title": "Fast 1-D k-Means with a 0.01% Relative Excess SSE Tolerance",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "libqe": {
+      "author": "Cody L Marquart [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-3387-6792>)",
+      "maintainer": "Cody L Marquart <cody.marquart@wisc.edu>",
+      "title": "Shared C++ Core for Quantitative Ethnography Packages",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "libsaemR": {
+      "author": "Célestin Bigarré [aut],\nLinh Nguyen Phuong [aut],\nRomain Zakrajsek [aut],\nSébastien Benzekry [aut, ths, cre],\nKeith O'Hara [cph] (Author of the included OptimLib and BaseMatrixOps\nlibraries, see inst/COPYRIGHTS),\nInria [cph, fnd]",
+      "maintainer": "Sébastien Benzekry <sebastien.benzekry@inria.fr>",
+      "title": "SAEM Algorithm C++ Library",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "ltcodes": {
+      "author": "Justas Arbatauskis [aut, cre]",
+      "maintainer": "Justas Arbatauskis <info@kokybiskasvetaine.lt>",
+      "title": "Validate Lithuanian Personal, Company, VAT and Bank Account\nCodes",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "lunarcast": {
+      "author": "Novri Suhermi [aut, cre, cph],\nSuhartono [aut],\nAndra Eka Wijayanti [aut],\nDimas Wahyu Saputra [aut]",
+      "maintainer": "Novri Suhermi <novri.suhermi@its.ac.id>",
+      "title": "Calendar Variation Models for Time Series with Moving Holidays",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "medsamplesize": {
+      "author": "Yechun Hong [aut],\nZhicheng Du [aut, cre]",
+      "maintainer": "Zhicheng Du <dgdzc@hotmail.com>",
+      "title": "Medical Research Sample Size and Power Calculation Tools",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "metamatsindiv": {
+      "author": "Célestin Bigarré [aut],\nLinh Nguyen Phuong [aut],\nRomain Zakrajsek [aut],\nSébastien Benzekry [aut, ths, cre],\nInria [cph, fnd]",
+      "maintainer": "Sébastien Benzekry <sebastien.benzekry@inria.fr>",
+      "title": "Mathematical Modeling of Metastases",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "mgcpd": {
+      "author": "Chaoqi Wu [aut, cre],\nZexi Cai [aut] (ORCID: <https://orcid.org/0000-0002-0253-8045>),\nHao Chen [aut],\nDoudou Zhou [aut] (ORCID: <https://orcid.org/0000-0002-0830-2287>)",
+      "maintainer": "Chaoqi Wu <e1610406@u.nus.edu>",
+      "title": "Multi-Graph Change-Point Detection",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "mlesky": {
+      "author": "Erik Volz [aut, cre, cph],\nXavier Didelot [aut],\nVinicius Franceschi [ctb]",
+      "maintainer": "Erik Volz <erik.volz@gmail.com>",
+      "title": "Maximum Likelihood Phylodynamic Inference of Population Size",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "monteriskr": {
+      "author": "Aryaan Swain [aut, cre, cph],\nSahil Singh [ctb],\nAmrit Pal [ctb]",
+      "maintainer": "Aryaan Swain <aryaanswain@gmail.com>",
+      "title": "Bayesian Demand Modeling and Monte Carlo Risk Analysis for\nEvents",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "multihazard": {
+      "author": "Yusuf Eminoğlu [aut, cre, cph] (ORCID:\n<https://orcid.org/0009-0005-6000-2934>)",
+      "maintainer": "Yusuf Eminoğlu <geospacephilo@gmail.com>",
+      "title": "Multi-Hazard Exposure, Vulnerability and Risk Indices",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "nlmixr2bayes": {
+      "author": "Matthew L. Fidler [aut, cre] (ORCID:\n<https://orcid.org/0000-0001-8538-6691>),\nLukas A. Widmer [aut]",
+      "maintainer": "Matthew L. Fidler <matthew.fidler@gmail.com>",
+      "title": "Bayesian Interface for 'nlmixr2'",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "pedkindraw": {
+      "author": "R. Mark Sharp [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0002-6170-6942>)",
+      "maintainer": "R. Mark Sharp <rmsharp@me.com>",
+      "title": "Interactive Pedigree Drawings and Kinship",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "prcoords": {
+      "author": "Mingye Wang [aut, cre]",
+      "maintainer": "Mingye Wang <arthur200126@gmail.com>",
+      "title": "People's Rectified Coordinates",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "protectBayes": {
+      "author": "Selim Yaman [aut, cre] (ORCID: <https://orcid.org/0000-0003-4723-5512>),\nYasir Atalan [aut] (ORCID: <https://orcid.org/0009-0003-9219-4833>),\nJeff Gill [aut] (ORCID: <https://orcid.org/0000-0002-8592-8996>)",
+      "maintainer": "Selim Yaman <selimyaman26@gmail.com>",
+      "title": "Bayesian Partially Protected Lasso and Elastic Net Regression",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "pubsubr": {
+      "author": "Jean-Philippe Gravel [aut, cre],\nAaron Jacobs [ctb, cph] (Author of the 'sigterm' package, from which\nsrc/sigterm.c is adapted)",
+      "maintainer": "Jean-Philippe Gravel <jeanphilippe.gravel@gmail.com>",
+      "title": "Serverless Publish-Subscribe Interprocess Messaging",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "pyport": {
+      "author": "Yee How Lau [aut, cre, cph],\nMax Brunsfeld [cph] (Author of the vendored 'tree-sitter-python'\ngrammar),\nTree-sitter authors [cph] (Tree-sitter C headers and parser.c)",
+      "maintainer": "Yee How Lau <lauyeehow1986@gmail.com>",
+      "title": "Convert 'Python' Packages into Native 'R' Packages",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "r2lambda": {
+      "author": "Teofil Nakov [aut] (ORCID: <https://orcid.org/0009-0000-9589-5748>),\nNovica Nakov [aut, cre] (ORCID:\n<https://orcid.org/0009-0005-7773-7718>),\nDiscindo [cph]",
+      "maintainer": "Novica Nakov <nnovica@gmail.com>",
+      "title": "Deploy 'R' Scripts as AWS Lambda Functions",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "raylibr": {
+      "author": "Jeroen Janssens [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-5878-8924>),\nRamon Santamaria [cph] (Author of the bundled 'raylib' and 'raygui'\nlibraries),\nMarcus Geelnard [cph] (GLFW library),\nCamilla Löwy [cph] (GLFW library),\nDavid Reid [cph] (miniaudio and dr_libs libraries),\nSean Barrett [cph] (stb libraries),\nJohannes Kuhlmann [cph] (cgltf library),\nPhilip Rideout [cph] (par_shapes library),\nDominic Szablewski [cph] (qoi and qoa libraries),\nJoshua Reisenauer [cph] (jar_xm and jar_mod libraries),\nRomain Dalmaso [cph] (libxm, on which jar_xm is based),\nbzt [cph] (m3d library),\nSyoyo Fujita [cph] (tinyobj_loader_c library),\nJohann Nadalutti [cph] (vox_loader library),\nMicha Mettke [cph] (sdefl and sinfl libraries),\nKevlin Henney [cph] (dirent for Win32),\nJeffery Myers [cph] (fix_win32_compatibility header),\nThe Khronos Group Inc. [cph] (OpenGL API definitions in glad)",
+      "maintainer": "Jeroen Janssens <jeroen@jeroenjanssens.com>",
+      "title": "Wrapper for 'raylib', a Simple Library for Video Game\nProgramming",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "rbe": {
+      "author": "Max Kuhn [aut, cre] (ORCID: <https://orcid.org/0000-0003-2402-136X>),\nPosit Software, PBC [cph, fnd] (ROR: <https://ror.org/03wc8by49>)",
+      "maintainer": "Max Kuhn <max@posit.co>",
+      "title": "Rule-Based Ensembles",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "rdittools": {
+      "author": "Aska Salsabila [aut, cre]",
+      "maintainer": "Aska Salsabila <askasalsabila5@gmail.com>",
+      "title": "Parametric and Non-Parametric Regression Discontinuity in Time",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "resolveR": {
+      "author": "Gilles Colling [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0003-3070-6066>)",
+      "maintainer": "Gilles Colling <gilles.colling051@gmail.com>",
+      "title": "Predicting Sample Outcomes from Compositional Data",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "restaurabee": {
+      "author": "Emerson Dechechi Chambó [aut, cre] (ORCID:\n<https://orcid.org/0000-0003-3507-3106>),\nMiriam Monteiro da Costa [aut],\nWesley Lopes Vilela [aut],\nRaissa Castro Nunes [aut],\nRyan Mota Mendes [aut],\nEdmilson Santos Silva [aut],\nCarlos Alfredo Lopes de Carvalho [aut]",
+      "maintainer": "Emerson Dechechi Chambó <chamboed@ufrb.edu.br>",
+      "title": "Prioritization of Plant Species for Ecological Restoration Using\nPlant-Pollinator Interaction Networks",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "rrabbit": {
+      "author": "Yee How Lau [aut, cre, cph]",
+      "maintainer": "Yee How Lau <lauyeehow1986@gmail.com>",
+      "title": "Privacy-Preserving Declarative 'OMOP' Mapping Workbench",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "rusagi": {
+      "author": "Yee How Lau [aut, cre, cph]",
+      "maintainer": "Yee How Lau <lauyeehow1986@gmail.com>",
+      "title": "Privacy-Preserving Terminology Mapper for 'OMOP' Vocabularies",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "saunadata": {
+      "author": "Vasyl Korobkin [aut, cre],\nDIVELUX Inc. [cph, fnd]",
+      "maintainer": "Vasyl Korobkin <hello@diveluxsaunahat.com>",
+      "title": "Open Data on Sauna and Bathing Culture",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "sdvplotR": {
+      "author": "Saiem Gilani [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0002-7194-9067>),\nSebastian Carl [aut],\nJared Lee [aut],\nCamden Kay [aut],\nAndrew Weatherman [aut] (Author of the included 'gtUtils' code)",
+      "maintainer": "Saiem Gilani <saiem.gilani@gmail.com>",
+      "title": "Sports Team Logo Plots in 'ggplot2', 'gt' and 'reactable'",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "sightlines": {
+      "author": "Gianmarco Alberti [aut, cre]",
+      "maintainer": "Gianmarco Alberti <gianmarcoalberti@gmail.com>",
+      "title": "Visibility Analysis on Terrain Rasters",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "siopr": {
+      "author": "André Leite [aut, cre] (ORCID: <https://orcid.org/0000-0002-4718-9766>),\nMarcos Wasiliew [aut] (ORCID: <https://orcid.org/0009-0004-4694-3159>),\nHugo Vasconcelos [aut] (ORCID: <https://orcid.org/0000-0001-6249-0920>),\nCarlos Amorim [aut] (ORCID: <https://orcid.org/0000-0001-6315-8305>),\nDiogo Bezerra [aut] (ORCID: <https://orcid.org/0000-0002-1216-8674>),\nJúlia Nascimento Barreto [aut] (ORCID:\n<https://orcid.org/0009-0004-2851-7770>)",
+      "maintainer": "André Leite <leite@castlab.org>",
+      "title": "Brazilian Federal Budget ('SIOP') and Parliamentary Amendments",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "spatialcluster": {
+      "author": "Mark Padgham [aut, cre] (ORCID:\n<https://orcid.org/0000-0003-2172-5265>),\nMichael Sumner [ctb] (ORCID: <https://orcid.org/0000-0002-2471-7511>)",
+      "maintainer": "Mark Padgham <mark.padgham@email.com>",
+      "title": "Spatially Contiguous Clustering with the 'Redcap' Algorithm",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "stUPscales": {
+      "author": "Jairo Arturo Torres-Matallana [aut, cre],\nU. Leopold [ctb],\nG.B.M. Heuvelink [ctb]",
+      "maintainer": "Jairo Arturo Torres-Matallana <jairo.torres@hereon.de>",
+      "title": "Spatio-Temporal Uncertainty Propagation Across Multiple Scales",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "svylearn": {
+      "author": "Sunday A. Adetunji [aut, cre] (affiliation: Oregon State University),\nOluwatimileyin A. Adetunji [aut] (affiliation: Bowen University)",
+      "maintainer": "Sunday A. Adetunji <sundayadetunjisa@gmail.com>",
+      "title": "Design-Consistent Statistical Learning, Calibration, and\nInference for Complex Surveys",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "topo": {
+      "author": "Martim de Freitas [aut, cre] (ORCID:\n<https://orcid.org/0009-0001-0138-8057>),\nPedro Stumpo [aut] (ORCID: <https://orcid.org/0009-0007-1035-6464>),\nLeonor Guerra-Guimarães [aut] (ORCID:\n<https://orcid.org/0000-0002-9676-1036>),\nAntonio Jesús Muñoz-Pajares [aut] (ORCID:\n<https://orcid.org/0000-0002-2505-8116>),\nCarla Pinheiro [cph, fnd] (ORCID:\n<https://orcid.org/0000-0002-7799-0183>)",
+      "maintainer": "Martim de Freitas <mfg7103@hotmail.com>",
+      "title": "Evaluating Gap and Residue Topologies in Sequence Alignments",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "vpndetection": {
+      "author": "Uman Shahzad [aut, cre],\nMslm Dev [cph]",
+      "maintainer": "Uman Shahzad <uman@vpndetection.io>",
+      "title": "Client for the 'VPNDetection' API",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "wkNNMI": {
+      "author": "Sebastian Daberdaku [aut, cre],\nErica Tavazzi [aut],\nSystems Biology and Bioinformatics Group http://sysbiobig.dei.unipd.it/\n[cph]",
+      "maintainer": "Sebastian Daberdaku <sebastiandaberdaku@gmail.com>",
+      "title": "A Mutual Information-Weighted k-NN Imputation Algorithm",
+      "lastUpdated": "2026-12-27T09:38:29.244Z"
     }
   }
 }
