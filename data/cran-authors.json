@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-27T09:38:29.244Z",
-  "totalPackages": 26204,
-  "processedPackages": 28045,
+  "lastUpdated": "2027-01-01T12:22:55.555Z",
+  "totalPackages": 26233,
+  "processedPackages": 28078,
   "authorData": {
     "AATtools": {
       "author": "Sercan Kahveci [aut, cre]",
@@ -168272,6 +168272,204 @@
       "maintainer": "Sebastian Daberdaku <sebastiandaberdaku@gmail.com>",
       "title": "A Mutual Information-Weighted k-NN Imputation Algorithm",
       "lastUpdated": "2026-12-27T09:38:29.244Z"
+    },
+    "CVFcentroid": {
+      "author": "Richard Kasa [aut, cre]",
+      "maintainer": "Richard Kasa <kasa.richard@uni-bge.hu>",
+      "title": "Centroid Analysis for Organizational Culture Assessment",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "CoxRTL": {
+      "author": "Huer Gao [aut, cre, cph],\nLulu Pan [aut, cph],\nYongfu Yu [ctb, cph],\nGuoyou Qin [ctb, cph]",
+      "maintainer": "Huer Gao <26111020050@m.fudan.edu.cn>",
+      "title": "Deployment-Oriented Recalibrated Transfer Learning for Survival\nPrediction",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "DelphiR": {
+      "author": "Yuri Calleo [aut, cre, cph]",
+      "maintainer": "Yuri Calleo <yuri.calleo@unimercatorum.it>",
+      "title": "Statistical Analysis of Delphi Studies",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "EFMgof": {
+      "author": "Guangbao Guo [aut, cre],\nYuanyuan Zhou [aut]",
+      "maintainer": "Guangbao Guo <ggb11111111@163.com>",
+      "title": "Goodness-of-Fit Tests for Elliptical Factor Models",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "MGRIDCOPULA": {
+      "author": "Rogelio Salinas Gutiérrez [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0002-1669-4460>),\nByron Axel Morales Gutiérrez [aut, cph] (ORCID:\n<https://orcid.org/0009-0006-3446-3830>),\nManuel Alonso Segoviano Baltazar [aut, cph] (ORCID:\n<https://orcid.org/0009-0007-1494-7472>),\nPedro Abraham Montoya Calzada [aut, cph] (ORCID:\n<https://orcid.org/0009-0002-3497-210X>),\nLuz Judith Rodríguez Esparza [aut, cph] (ORCID:\n<https://orcid.org/0000-0003-2241-1102>)",
+      "maintainer": "Rogelio Salinas Gutiérrez <rogelio.salinas@edu.uaa.mx>",
+      "title": "Estimate Multidimensional Grid Copulas Using Bivariate Grid\nCopulas",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "SEMFC": {
+      "author": "Alain Luong [aut, rev],\nArthur Tenenhaus [cre, aut, rev, ths]",
+      "maintainer": "Arthur Tenenhaus <arthur.tenenhaus@centralesupelec.fr>",
+      "title": "Structural Equation Modeling with Factors and Composites",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "adm": {
+      "author": "Admir Cesar de Oliveira Junior [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-1946-0475>),\nSantiago José Elías Velazco [aut] (ORCID:\n<https://orcid.org/0000-0002-7527-0967>)",
+      "maintainer": "Admir Cesar de Oliveira Junior  <admircjunior@gmail.com>",
+      "title": "Constructing, Predicting, and Post-Processing Abundance-Based\nSpecies Distribution Models",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "bayesSampleMix": {
+      "author": "Diego Andres Perez Ruiz [aut, cre, cph],\nConstanza Avalos Valdebenito [aut, cph]",
+      "maintainer": "Diego Andres Perez Ruiz <diego.perezruiz@manchester.ac.uk>",
+      "title": "Contamination-Aware Bayesian Integration of Probability and\nNon-Probability Samples",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "blindssd": {
+      "author": "Gosuke Homma [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-6854-5627>)",
+      "maintainer": "Gosuke Homma <my.name.is.gosuke@gmail.com>",
+      "title": "Bayesian Safety Signal Detection for Blinded Clinical Trial Data",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "boundarygap": {
+      "author": "Abolfazl Derakhshan [aut, cph],\nElham Elahifard [aut, cre],\nAghajan Bahadori [ctb],\nShaaban Zarei [ctb],\nHossein Norouzi [ctb]",
+      "maintainer": "Elham Elahifard <e.elahifard@asnrukh.ac.ir>",
+      "title": "Boundary Line Analysis for Yield Gap Studies",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "catmech": {
+      "author": "Patrick Iben [aut, cre, cph] (ORCID:\n<https://orcid.org/0009-0005-2443-7973>)",
+      "maintainer": "Patrick Iben <patrickiben@gmail.com>",
+      "title": "Auditable Model-Based Imputation and Category Sensitivity",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "cpv2017": {
+      "author": "Denis Rodriguez [aut, cre, cph]",
+      "maintainer": "Denis Rodriguez <denisyenrc@gmail.com>",
+      "title": "Microdata of the 2017 Population and Housing Census of Peru",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "dsarima": {
+      "author": "Novri Suhermi [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0002-8016-5803>),\nSuhartono [aut] (ORCID: <https://orcid.org/0000-0002-4194-7220>),\nAditya Rasyiid Ariant [aut],\nAndra Eka Wijayanti [aut],\nMohammad Imam Mahmudin [aut],\nHollyviar Resnias Putri Zalukhu [aut],\nDimas Wahyu Saputra [aut]",
+      "maintainer": "Novri Suhermi <novri.suhermi@its.ac.id>",
+      "title": "Double Seasonal ARIMA Models by Conditional Least Squares",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "fcv": {
+      "author": "Zhijing Wang [aut, cre] (School of Statistics, Beijing Normal\nUniversity)",
+      "maintainer": "Zhijing Wang <wangzhijing@bnu.edu.cn>",
+      "title": "Fission Cross-Validation for Network Data",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "genmeananalysis": {
+      "author": "Blesson B. Varghese [aut, cre],\nNiji M S [aut],\nAnu J Prakash [aut],\nSruthi T [aut],\nJith S S [aut]",
+      "maintainer": "Blesson B. Varghese <blessonvarghese1234@gmail.com>",
+      "title": "Generation Mean Analysis in Plant Breeding",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "ggtypst": {
+      "author": "Hao Cheng [aut, cre, cph],\nStein Are Sæther [ctb]",
+      "maintainer": "Hao Cheng <Yousa-Mirage@foxmail.com>",
+      "title": "Render High-Quality Text and Formulas in 'ggplot2' by 'Typst'",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "ggumap": {
+      "author": "Jeroen Janssens [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-5878-8924>),\nApple Inc. [cph] (Rust implementation of UMAP and NNDescent\n('embedding-atlas')),\nAuthors of the dependency Rust crates [ctb] (see inst/AUTHORS)",
+      "maintainer": "Jeroen Janssens <jeroen@jeroenjanssens.com>",
+      "title": "UMAP Layers for 'ggplot2'",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "hexamap": {
+      "author": "Hawre Jalal [aut] (ORCID: <https://orcid.org/0000-0002-8224-6834>),\nFernando Alarid-Escudero [aut, cre] (ORCID:\n<https://orcid.org/0000-0001-5076-1172>),\nNational Cancer Institute [fnd] (CISNET grants U01CA319218, U01CA319117\nand U01CA319219)",
+      "maintainer": "Fernando Alarid-Escudero <falarid@stanford.edu>",
+      "title": "Hexagonal Heatmaps for Age-Period-Cohort Data",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "hovercraft": {
+      "author": "Harsh Verma [aut, cre, cph] (Copyright holder of the package and of the\nbundled hovercraft tip engine)",
+      "maintainer": "Harsh Verma <analyticswithharsh@gmail.com>",
+      "title": "Interactive, Themeable Tooltips that Pin, Expand and Host\nWidgets",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "idi": {
+      "author": "Quentin Le Coent [aut, cre],\nChen Hu [aut]",
+      "maintainer": "Quentin Le Coent <qlecoen1@jh.edu>",
+      "title": "Index Date Imputation",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "igamingtools": {
+      "author": "Arthur Wright [aut, cre],\niGaming Tools [cph, fnd]",
+      "maintainer": "Arthur Wright <hello@i-gaming.tools>",
+      "title": "Slot Game Specifications from the 'iGaming Tools' API",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "kinryuka": {
+      "author": "Rezzy Eko Caraka [aut, cre] (ORCID:\n<https://orcid.org/0000-0002-1812-7478>),\nVijaya Isnaniawardhani [aut] (ORCID:\n<https://orcid.org/0000-0001-7387-1139>),\nEsa Prakasa [aut] (ORCID: <https://orcid.org/0000-0003-4685-6309>),\nYudo Anggoro [aut] (ORCID: <https://orcid.org/0000-0002-5300-2523>),\nRung Ching Chen [aut] (ORCID: <https://orcid.org/0000-0001-7621-1988>)",
+      "maintainer": "Rezzy Eko Caraka <rezzyekocaraka@gmail.com>",
+      "title": "Spatial Analytics Toolkit for Food Security Index Modelling",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "kyma": {
+      "author": "Giancarlo Vercellino [aut, cre]",
+      "maintainer": "Giancarlo Vercellino <giancarlo.vercellino@gmail.com>",
+      "title": "Multiscale Wave Decomposition and Probabilistic Forecasting",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "leveyjennings": {
+      "author": "Phuc Duy Nguyen [aut, cre]",
+      "maintainer": "Phuc Duy Nguyen <npduylab@gmail.com>",
+      "title": "Levey-Jennings Quality Control Charts and Westgard Rules",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "lpaport": {
+      "author": "Hasan Djidu [aut, cre] (ORCID: <https://orcid.org/0000-0003-1110-6815>)",
+      "maintainer": "Hasan Djidu <hasandjidu@gmail.com>",
+      "title": "Portable Latent Profile Models for Deployment Outside R",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "nodecode": {
+      "author": "Foresight Labs [aut, cre, cph]",
+      "maintainer": "Foresight Labs <hi@nodecode.ai>",
+      "title": "Client for 'Cyber v1' Inference and Streamable 'MCP' APIs",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "pgplsim": {
+      "author": "Yoon Bae Jun [aut, cre]",
+      "maintainer": "Yoon Bae Jun <junpeea@gmail.com>",
+      "title": "Penalized Generalized Partially Linear Single-Index Models",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "raefy": {
+      "author": "Exequiel Trujillo Escobar [aut, cre] (ORCID:\n<https://orcid.org/0009-0007-4519-0214>)",
+      "maintainer": "Exequiel Trujillo Escobar <exequiel.trujillo@ug.uchile.cl>",
+      "title": "Interface to Royal Spanish Academy Data",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "rccwbgt": {
+      "author": "Yifei Zheng [aut, cre, cph] (ORCID:\n<https://orcid.org/0009-0001-4858-2025>)",
+      "maintainer": "Yifei Zheng <zyf0717@gmail.com>",
+      "title": "Outdoor Wet Bulb Globe Temperature from Station Observations",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "retrogroup": {
+      "author": "William Michael Landau [aut, cre] (ORCID:\n<https://orcid.org/0000-0003-1878-3253>),\nEli Lilly and Company [cph, fnd]",
+      "maintainer": "William Michael Landau <will.landau.oss@gmail.com>",
+      "title": "Reconstruct Patient-Level Subgroup Membership in Survival Data",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "spatialmcda": {
+      "author": "Yusuf Eminoğlu [aut, cre, cph] (ORCID:\n<https://orcid.org/0009-0005-6000-2934>)",
+      "maintainer": "Yusuf Eminoğlu <geospacephilo@gmail.com>",
+      "title": "Spatial Multi-Criteria Decision Analysis Under Uncertainty",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "sysPrep": {
+      "author": "Andrew Farrey [aut, cre, cph] (ORCID:\n<https://orcid.org/0000-0003-4279-0998>),\nUniversity of Kentucky [cph] (Copyright in work after version 0.1.0;\nsee inst/COPYRIGHTS),\nCenters for Disease Control and Prevention [fnd] (Supported development\nsince September 2026 in part; Cooperative Agreement 5\nNU17CE010182-03-00)",
+      "maintainer": "Andrew Farrey <afarrey11@outlook.com>",
+      "title": "Preprocessing Methods for NSSP ESSENCE Syndromic Surveillance\nData",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
+    },
+    "tsengine": {
+      "author": "Diego J. Pedregal [aut, cre]",
+      "maintainer": "Diego J. Pedregal <diego.pedregal@uclm.es>",
+      "title": "Transfer Function and Box-Jenkins Time Series Modeling",
+      "lastUpdated": "2027-01-01T12:22:55.555Z"
     }
   }
 }
